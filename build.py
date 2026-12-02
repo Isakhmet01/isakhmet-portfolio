@@ -32,7 +32,7 @@ for locale, values in content.items():
 <title>Isakhmet Musakhan · {role}</title>
 <meta name="description" content="{intro}">
 {alternates}
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=compact-1">
 <script src="script.js" defer></script>
 </head>
 <body>
@@ -48,7 +48,7 @@ for locale, values in content.items():
 <figure class="portrait"><img src="portrait.jpg" width="960" height="1280" alt="{portrait_alt}"><figcaption>{portrait}</figcaption></figure>
 </section>
 <section id="education"><h2>{education}</h2><div class="grid"><p>{school}</p><div><h3>{subjects}</h3><ul>{entries(courses)}</ul></div></div></section>
-<section id="project"><h2>{project}</h2><article class="card"><p class="eyebrow">Basics of Information Systems</p><h3>Gym Booking System</h3><p>{summary}</p><h4>{contribution}</h4><p>{security}</p><ul class="tags">{entries(("Java", "Spring Boot", "PostgreSQL", "Flyway"))}</ul><figure class="project-shot"><img src="gym-schedule.png" width="1013" height="923" loading="lazy" alt="{schedule}"><figcaption>{schedule}</figcaption></figure></article></section>
+<section id="project"><h2>{project}</h2><article class="card"><p class="eyebrow">Basics of Information Systems</p><h3>Gym Booking System</h3><p>{summary}</p><h4>{contribution}</h4><p>{security}</p><ul class="tags">{entries(("Java", "Spring Boot", "PostgreSQL", "Flyway"))}</ul><figure class="project-shot"><a href="gym-schedule.png"><img src="gym-schedule.png" width="1013" height="923" loading="lazy" alt="{schedule}"></a><figcaption>{schedule}</figcaption></figure></article></section>
 <section id="about"><h2>{about}</h2><div class="grid"><p>{interests}</p><div><h3>{tech}</h3><ul class="tags">{entries(skills)}</ul></div></div></section>
 <section id="contact"><h2>{contact}</h2><a class="button" href="https://github.com/Isakhmet01">{github}</a><p class="privacy">{privacy}</p></section>
 </main><footer class="shell">Isakhmet Musakhan</footer>
