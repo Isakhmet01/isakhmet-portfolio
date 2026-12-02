@@ -1,0 +1,6 @@
+sequenceDiagram
+    actor Visitor
+    participant Page as Localized portfolio
+    Visitor->>Page: Open project section
+    Visitor->>Page: Select another language
+    Page-->>Visitor: Open the same section in the selected locale
