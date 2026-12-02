@@ -16,7 +16,7 @@ def entries(values):
     return "".join(f"<li>{escape(value)}</li>" for value in values)
 
 for locale, values in content.items():
-    home, education, project, about, contact, skip, role, intro, campus, school, subjects, summary, contribution, security, tech, interests, github, privacy, choose, campus_alt, schedule = map(escape, values)
+    home, education, project, about, contact, skip, role, intro, portrait, school, subjects, summary, contribution, security, tech, interests, github, privacy, choose, portrait_alt, schedule = map(escape, values)
     navigation = "".join(f'<a href="#{section}">{label}</a>' for section, label in zip(sections, (home, education, project, about, contact)))
     switches = "".join(
         f'<a href="{file}" hreflang="{lang}" lang="{lang}"'
@@ -45,7 +45,7 @@ for locale, values in content.items():
 <main id="main" tabindex="-1" class="shell">
 <section id="home" class="hero">
 <div><p class="eyebrow">{role}</p><h1>Isakhmet<br>Musakhan<span>.</span></h1><p class="intro">{intro}</p><a class="button" href="#project">Gym Booking System</a></div>
-<figure class="campus"><img src="kbtu.png" width="1200" height="1600" alt="{campus_alt}"><figcaption>{campus}</figcaption></figure>
+<figure class="portrait"><img src="portrait.jpg" width="960" height="1280" alt="{portrait_alt}"><figcaption>{portrait}</figcaption></figure>
 </section>
 <section id="education"><h2>{education}</h2><div class="grid"><p>{school}</p><div><h3>{subjects}</h3><ul>{entries(courses)}</ul></div></div></section>
 <section id="project"><h2>{project}</h2><article class="card"><p class="eyebrow">Basics of Information Systems</p><h3>Gym Booking System</h3><p>{summary}</p><h4>{contribution}</h4><p>{security}</p><ul class="tags">{entries(("Java", "Spring Boot", "PostgreSQL", "Flyway"))}</ul><figure class="project-shot"><img src="gym-schedule.png" width="1013" height="923" loading="lazy" alt="{schedule}"><figcaption>{schedule}</figcaption></figure></article></section>

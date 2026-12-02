@@ -39,8 +39,8 @@ footer { padding-block:1rem; color:var(--muted); }
   .header > nav:first-of-type { order:3; flex-basis:100%; }
   .hero,.grid { grid-template-columns:1fr; }
 }
-.campus,.project-shot { margin:0; border:1px solid var(--line); border-radius:1rem; overflow:hidden; background:#142b38; }
-.campus img,.project-shot img { display:block; width:100%; height:auto; }
-.campus img { aspect-ratio:4 / 3; object-fit:cover; object-position:center 61%; }
+.portrait,.project-shot { margin:0; border:1px solid var(--line); border-radius:1rem; overflow:hidden; background:#142b38; }
+.portrait img,.project-shot img { display:block; width:100%; height:auto; }
+.portrait img { aspect-ratio:4 / 3; object-fit:cover; object-position:center 80%; }
 .project-shot { margin-top:1.4rem; }
 figcaption { padding:.5rem .85rem; color:var(--muted); font-size:.9rem; }
